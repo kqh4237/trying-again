@@ -1,0 +1,9 @@
+open dev container
+open the folder in the dev container
+start with all the paths that you need, all the annotations and methods for those
+write several utility methods, or if youre using JSON you might not need them, employee object convert that to JSON, and the same thing for department and timecard
+do the reverse, write one that take a JSON string and converts it into each one of those objects
+don't have to write your own objects, all in the data layer
+once you have that done, get individual objects/start filling out the methods. Look at starter files. Difference is you are converting not printing. You just gotta convert instead print
+DO the same thing for GET, POST, DELETE, PUT
+once you get all those working, start adding validations.
